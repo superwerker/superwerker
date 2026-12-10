@@ -27,7 +27,7 @@ export class ControlTowerStack extends NestedStack {
     });
     logArchiveAccount.applyRemovalPolicy(RemovalPolicy.RETAIN);
 
-    // due to legacy reasons and dependencies these parameters are named diffrently and managed seperately
+    // due to legacy reasons and dependencies these parameters are named diffrently and managed separately
     const logArchiveParam = new ssm.StringParameter(this, 'LogArchiveAccountParameter', {
       description: '(superwerker) account id of logarchive account',
       parameterName: ControlTowerStack.accountIdLogArchiveParameter,
